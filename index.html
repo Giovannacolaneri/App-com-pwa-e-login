@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+  <main>
+    <div>
+      <h1>Login</h1>
+
+      <form id="loginForm">
+        <label>Email:<br>
+          <input type="email" id="email" required>
+        </label><br><br>
+
+        <label>Senha:<br>
+          <input type="password" id="senha" required>
+        </label><br><br>
+
+        <button type="submit">Entrar</button>
+      </form>
+    </div>
+  </main>
+
+  <div class="imagem">
+    <img src="imagens/fundo-login.avif" alt="">
+  </div>
+
+  <script src="firebase-config.js" type="module"></script>
+  <script src="FirebaseAuthService.js" type="module"></script>
+  <script src="login.js" type="module"></script>
+  <script src="serviceworker-register.js"></script>
+</body>
+</html>
